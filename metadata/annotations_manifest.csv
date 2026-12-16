@@ -1,0 +1,13 @@
+file_name,camera_id,camera_group,event_label,start_sec,end_sec,duration_sec,split,permitted_source,privacy_audit
+Normal_Videos001_x264.mp4,CAM_01,GRP_TRAIN_MAIN,normal,0,18,18,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Shoplifting013_x264.mp4,CAM_02,GRP_TRAIN_MAIN,shoplifting,7,64,57,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Vandalism003_x264.mp4,CAM_03,GRP_TRAIN_MAIN,vandalism,14,20,6,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Vandalism004_x264.mp4,CAM_04,GRP_TRAIN_MAIN,vandalism,3,78,75,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Normal_Videos004_x264.mp4,CAM_05,GRP_TRAIN_MAIN,normal,0,29,29,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Shoplifting016_x264.mp4,CAM_06,GRP_TRAIN_MAIN,shoplifting,14,32,18,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Shoplifting017_x264.mp4,CAM_07,GRP_TRAIN_MAIN,shoplifting,5,13,8,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Vandalism030_x264.mp4,CAM_08,GRP_TRAIN_MAIN,vandalism,2,43,41,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Vandalism035_x264.mp4,CAM_09,GRP_TEST_HOLDOUT,vandalism,7,17,10,test,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Normal_Videos020_x264.mp4,CAM_10,GRP_TEST_HOLDOUT,normal,0,15,15,test,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Shoplifting022_x264.mp4,CAM_11,GRP_TEST_HOLDOUT,shoplifting,8,66,58,test,UCF_Crime_Public_Kaggle,PASS_NO_PII
+Normal_Videos022_x264.mp4,CAM_12,GRP_TRAIN_MAIN,normal,0,12,12,train,UCF_Crime_Public_Kaggle,PASS_NO_PII
